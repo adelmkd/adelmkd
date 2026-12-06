@@ -13,7 +13,7 @@ The agent wrote this poster as one Python script, in four passes.
 ### [Last Stop](https://oddra.me/laststop-demo/)
 
 A top-down speedrun game in three.js. Time only moves when you move.
-[Play the demo](https://oddra.me/laststop-demo/) (world 1, keyboard or gamepad).
+[Play the demo](https://oddra.me/laststop-demo/) (world 1, keyboard, gamepad or touch).
 
 <img src="media/laststop.gif" width="220" alt="Last Stop gameplay">
 
